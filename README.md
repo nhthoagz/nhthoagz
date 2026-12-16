@@ -27,7 +27,8 @@ I am a recent Artificial Intelligence graduate from FPT University. I have hands
 
 - **VN Regulatory RAG:** Vietnamese legal QA with verifiable citations  
   `BM25` · `Dense Retrieval` · `Embeddings` · `FastAPI`  
-  Article/Clause/Fallback **1.00**, OOS **0.857**, Calc **15/15**
+  Article/Clause/Fallback **1.00**, OOS **0.857**, Calc **15/15**  
+  [GitHub](https://github.com/nhthoagz/vn-regulatory-rag)
 
 ---
 
