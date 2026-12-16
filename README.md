@@ -1,33 +1,33 @@
 # Hi, I'm Nhat Hoang 👋
 
 ### AI Engineer | Computer Vision & MLOps
-I am a recent Artificial Intelligence graduate from FPT University. I have hands-on experience building end-to-end ML pipelines—from data processing and model training to quantization and edge deployment—along with 6 months of ML internship experience at VNPT Media on a 333K-record telecom dataset (ROC-AUC 0.813).
+I am a recent Artificial Intelligence graduate from FPT University. I have hands-on experience building end to end ML pipelines, from data processing and model training to quantization and edge deployment. I also completed a 6 months ML internship at VNPT Media, working on a 333K record telecom dataset with ROC-AUC 0.813.
 
-- 🔭 Focusing on **Computer Vision** (YOLO, Object Tracking, 3D Vision/Point Cloud), **LLM/RAG applications**, and deploying optimized models with **ONNX Runtime & FastAPI**.
+- 🔭 Focusing on **Computer Vision** (YOLO, Object Tracking, 3D Vision, Point Cloud), **LLM and RAG applications**, and deploying optimized models with **ONNX Runtime and FastAPI**.
 - 💼 Former **AI/DA Intern** at **VNPT Media**.
-- 🎯 Goal: Become a Production AI Engineer, solving real-world problems with optimized and deployable models.
+- 🎯 Goal: Become a Production AI Engineer, solving real world problems with optimized and deployable models.
 
 ---
 
 ### 🚀 Featured Projects
 
-- **RGB2Point-Calorie (Capstone)** — Food calorie & mass estimation from a single RGB image  
+- **RGB2Point-Calorie (Capstone):** Food calorie and mass estimation from a single RGB image  
   `YOLOv8` · `Vision Transformer` · `PointNet++` · `Android`  
-  MAE **117.57 kcal** (MetaFood3D) · mAP50 **80.1%** (UECFOOD100)
+  MAE **117.57 kcal** (MetaFood3D), mAP50 **80.1%** (UECFOOD100)
 
-- **PhytoScan** — Plant disease classification for 5 species / 20 classes  
+- **PhytoScan:** Plant disease classification for 5 species and 20 classes  
   `EfficientNetV2-S` · `MobileNetV3 Leaf Gate` · `PEFT/AMP` · `ONNX Runtime` · `FastAPI`  
-  Field holdout macro-F1 **0.6**, outperforming DeiT-39 (0.45)  
+  Field holdout macro F1 **0.6**, outperforming DeiT-39 (0.45)  
   [GitHub](https://github.com/nhthoagz/PhytoScan_Plant)
 
-- **SafeSite-VN** — Workplace PPE safety monitoring  
+- **SafeSite-VN:** Workplace PPE safety monitoring  
   `YOLO11n` · `ByteTrack` · `ONNX INT8` · `SQLite`  
-  mAP50 **0.795** · mAP50-95 **0.510**  
+  mAP50 **0.795**, mAP50-95 **0.510**  
   [GitHub](https://github.com/nhthoagz/safesite-vn)
 
-- **VN Regulatory RAG** — Vietnamese legal QA with verifiable citations  
+- **VN Regulatory RAG:** Vietnamese legal QA with verifiable citations  
   `BM25` · `Dense Retrieval` · `Embeddings` · `FastAPI`  
-  Article/Clause/Fallback **1.00** · OOS **0.857** · Calc **15/15**
+  Article/Clause/Fallback **1.00**, OOS **0.857**, Calc **15/15**
 
 ---
 
@@ -63,8 +63,8 @@ I am a recent Artificial Intelligence graduate from FPT University. I have hands
 ---
 
 ### 🎓 Certificates & Languages
-- **Coursera:** IBM AI Enterprise Workflow · Natural Language Processing · Big Data Specialization
-- **English:** TOEIC 720 (good communication & technical reading)
+- **Coursera:** IBM AI Enterprise Workflow, Natural Language Processing, Big Data Specialization
+- **English:** TOEIC 720 (good communication and technical reading)
 - **Japanese / Chinese:** Basic communication
 
 ---
